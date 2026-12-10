@@ -1,6 +1,6 @@
 /* Service worker de ActivSludge Pro: permite abrir la app sin conexión.
    Al publicar una versión nueva, cambiar el nombre de la caché. */
-var CACHE='activsludge-v2';
+var CACHE='activsludge-v3';
 var ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js'];
 
 self.addEventListener('install',function(e){
